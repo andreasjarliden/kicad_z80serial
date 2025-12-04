@@ -33,7 +33,7 @@
 		(tenting front back)
 		(grid_origin 25.4 152.4)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_00000000_000000a5)
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions no)
@@ -66,10 +66,10 @@
 			(crossoutdnponfab yes)
 			(subtractmaskfromsilk no)
 			(outputformat 1)
-			(mirror yes)
-			(drillshape 2)
+			(mirror no)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "/Users/andreas/Desktop/")
+			(outputdirectory "fabrication/")
 		)
 	)
 	(net 0 "")
@@ -3685,7 +3685,7 @@
 		(descr "Through hole angled pin header, 2x20, 2.54mm pitch, 6mm pin length, double rows")
 		(tags "Through hole angled pin header THT 2x20 2.54mm double row")
 		(property "Reference" "P105"
-			(at 5.655 -2.27 90)
+			(at 5.08 -3.81 180)
 			(layer "F.SilkS")
 			(uuid "7ca2b2f7-e9c4-4d7f-8591-d3f2c8d77d65")
 			(effects
@@ -7862,7 +7862,7 @@
 		(descr "Through hole angled pin header, 2x06, 2.54mm pitch, 6mm pin length, double rows")
 		(tags "Through hole angled pin header THT 2x06 2.54mm double row")
 		(property "Reference" "J201"
-			(at 5.08 15.24 90)
+			(at 5.08 16.51 180)
 			(layer "F.SilkS")
 			(uuid "1442db69-1eaf-41f4-a67f-fe38687a5b7b")
 			(effects
@@ -13915,8 +13915,8 @@
 		)
 	)
 	(gr_line
-		(start 290.83 235.585)
-		(end 200.025 235.585)
+		(start 290.83 234.95)
+		(end 200.025 234.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -13925,8 +13925,8 @@
 		(uuid "2f34588f-326c-40ee-a1d1-84684416c1e5")
 	)
 	(gr_line
-		(start 200.025 235.585)
-		(end 200.025 147.955)
+		(start 200.025 234.95)
+		(end 200.025 148.59)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -13935,8 +13935,8 @@
 		(uuid "5dad0f1f-2ba7-479f-a84f-5a23fd7d48df")
 	)
 	(gr_line
-		(start 290.83 147.955)
-		(end 290.83 235.585)
+		(start 290.83 148.59)
+		(end 290.83 234.95)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -13945,8 +13945,8 @@
 		(uuid "b678271b-0040-4ab5-915f-0eb3d52208f2")
 	)
 	(gr_line
-		(start 200.025 147.955)
-		(end 290.83 147.955)
+		(start 200.025 148.59)
+		(end 290.83 148.59)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -14066,6 +14066,18 @@
 		(at 274.32 215.9 0)
 		(layer "F.SilkS")
 		(uuid "21b75ce8-8beb-4cca-8be3-8ac3a77d7a14")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "1"
+		(at 210.185 154.94 0)
+		(layer "F.SilkS")
+		(uuid "2205cc7b-5715-4b80-8570-f8b189423248")
 		(effects
 			(font
 				(size 1 1)
@@ -14215,6 +14227,18 @@
 			(justify right)
 		)
 	)
+	(gr_text "39"
+		(at 261.62 154.94 0)
+		(layer "F.SilkS")
+		(uuid "6b746365-c14b-4aeb-afe1-ae66735e1548")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
 	(gr_text "~{SYNCA}"
 		(at 274.32 195.58 0)
 		(layer "F.SilkS")
@@ -14298,6 +14322,18 @@
 			(justify left)
 		)
 	)
+	(gr_text "Z80 serial v1.0\n2025-12-01"
+		(at 277.495 233.045 0)
+		(layer "F.SilkS")
+		(uuid "8481a1a2-b4e6-4f11-84e2-d1267c3cce7a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "NC"
 		(at 216.535 228.6 0)
 		(layer "F.SilkS")
@@ -14344,6 +14380,30 @@
 				(thickness 0.15)
 			)
 			(justify right)
+		)
+	)
+	(gr_text "2"
+		(at 210.185 152.4 0)
+		(layer "F.SilkS")
+		(uuid "b3fc628a-92df-43b0-ac8a-02e6f1157099")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "40"
+		(at 261.62 152.4 0)
+		(layer "F.SilkS")
+		(uuid "b647cbcb-ae95-4b2c-a84d-41a952163001")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
 		)
 	)
 	(gr_text "TxDB"
