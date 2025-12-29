@@ -14275,7 +14275,7 @@
 			(justify left)
 		)
 	)
-	(gr_text "IEO"
+	(gr_text "IEI"
 		(at 279.4 166.37 0)
 		(layer "F.SilkS")
 		(uuid "712eb81b-d0df-4d6f-9e00-893b4772c06c")
@@ -14453,7 +14453,7 @@
 			)
 		)
 	)
-	(gr_text "IEO"
+	(gr_text "IEI"
 		(at 279.4 180.975 0)
 		(layer "F.SilkS")
 		(uuid "f4df3f71-3a55-4d2b-a704-3ec856590347")
