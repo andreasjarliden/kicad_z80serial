@@ -18669,7 +18669,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000568ee07f")
-		(property "Reference" "U201"
+		(property "Reference" "U101"
 			(at 87.63 81.28 0)
 			(effects
 				(font
@@ -18806,7 +18806,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "U201")
+					(reference "U101")
 					(unit 1)
 				)
 			)
@@ -18822,7 +18822,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000568fe22f")
-		(property "Reference" "P202"
+		(property "Reference" "P101"
 			(at 30.226 67.564 0)
 			(effects
 				(font
@@ -18877,7 +18877,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "P202")
+					(reference "P101")
 					(unit 1)
 				)
 			)
@@ -18892,7 +18892,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000568ff40e")
-		(property "Reference" "P204"
+		(property "Reference" "P103"
 			(at 161.29 17.78 0)
 			(effects
 				(font
@@ -18956,7 +18956,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "P204")
+					(reference "P103")
 					(unit 1)
 				)
 			)
@@ -18971,7 +18971,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000568ff456")
-		(property "Reference" "P205"
+		(property "Reference" "P104"
 			(at 171.45 41.91 0)
 			(effects
 				(font
@@ -19029,7 +19029,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "P205")
+					(reference "P104")
 					(unit 1)
 				)
 			)
@@ -19044,7 +19044,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000568ff738")
-		(property "Reference" "#PWR0201"
+		(property "Reference" "#PWR0101"
 			(at 130.81 71.12 0)
 			(effects
 				(font
@@ -19094,7 +19094,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "#PWR0201")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -19109,7 +19109,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c06e12")
-		(property "Reference" "U202"
+		(property "Reference" "U102"
 			(at 87.63 180.34 0)
 			(effects
 				(font
@@ -19282,7 +19282,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "U202")
+					(reference "U102")
 					(unit 1)
 				)
 			)
@@ -19298,7 +19298,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c0708f")
-		(property "Reference" "P201"
+		(property "Reference" "P102"
 			(at 35.814 160.02 0)
 			(effects
 				(font
@@ -19353,7 +19353,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "P201")
+					(reference "P102")
 					(unit 1)
 				)
 			)
@@ -19368,7 +19368,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c07356")
-		(property "Reference" "P203"
+		(property "Reference" "P105"
 			(at 195.326 108.458 0)
 			(effects
 				(font
@@ -19468,7 +19468,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "P203")
+					(reference "P105")
 					(unit 1)
 				)
 			)
@@ -19483,7 +19483,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c07a3c")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR0105"
 			(at 149.86 107.95 0)
 			(effects
 				(font
@@ -19533,7 +19533,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "#PWR0202")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -19548,7 +19548,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c0819b")
-		(property "Reference" "R209"
+		(property "Reference" "R101"
 			(at 128.778 144.78 90)
 			(effects
 				(font
@@ -19600,7 +19600,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "R209")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -19615,7 +19615,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000058c081fb")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR0102"
 			(at 130.81 157.48 0)
 			(effects
 				(font
@@ -19665,7 +19665,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "#PWR0203")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -19681,7 +19681,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "08ed3e96-6eeb-47bd-9b08-47b63f2151bc")
-		(property "Reference" "R217"
+		(property "Reference" "R104"
 			(at 220.98 99.0599 0)
 			(effects
 				(font
@@ -19735,7 +19735,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "R217")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -19751,7 +19751,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0bdb4f29-6f79-4779-94bb-76b0fde2612d")
-		(property "Reference" "C203"
+		(property "Reference" "C103"
 			(at 246.38 24.5109 0)
 			(effects
 				(font
@@ -19805,7 +19805,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "C203")
+					(reference "C103")
 					(unit 1)
 				)
 			)
@@ -19995,7 +19995,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "222ed9a8-55dc-4823-a581-b524aee50220")
-		(property "Reference" "C201"
+		(property "Reference" "C101"
 			(at 92.075 16.51 0)
 			(effects
 				(font
@@ -20049,7 +20049,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "C201")
+					(reference "C101")
 					(unit 1)
 				)
 			)
@@ -20239,7 +20239,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5a26a42b-2e8d-4a75-9f35-8df4be2cbdd9")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR0104"
 			(at 147.32 151.13 0)
 			(effects
 				(font
@@ -20289,7 +20289,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "#PWR0205")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -20391,7 +20391,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8474dc57-ebe1-45d4-b693-505510988f00")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0103"
 			(at 130.81 199.39 0)
 			(effects
 				(font
@@ -20441,7 +20441,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "#PWR0204")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -20457,7 +20457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8e73c1e7-769c-424a-8932-1e5454c804a1")
-		(property "Reference" "R216"
+		(property "Reference" "R103"
 			(at 220.98 91.4399 0)
 			(effects
 				(font
@@ -20511,7 +20511,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "R216")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -20527,7 +20527,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9c9303b7-8fb9-47c1-b916-624734ca7513")
-		(property "Reference" "R218"
+		(property "Reference" "R105"
 			(at 264.16 29.2099 0)
 			(effects
 				(font
@@ -20581,7 +20581,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "R218")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -20596,7 +20596,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a1228421-6b7c-47ee-b792-cb60a17ca470")
-		(property "Reference" "P101"
+		(property "Reference" "P106"
 			(at 260.35 41.91 0)
 			(effects
 				(font
@@ -20654,7 +20654,7 @@
 		(instances
 			(project "z80serial"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "P101")
+					(reference "P106")
 					(unit 1)
 				)
 			)
@@ -20669,7 +20669,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c077cc5f-b660-4112-9fbf-a4a31a060466")
-		(property "Reference" "C202"
+		(property "Reference" "C102"
 			(at 94.615 99.06 0)
 			(effects
 				(font
@@ -20723,7 +20723,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "C202")
+					(reference "C102")
 					(unit 1)
 				)
 			)
@@ -20738,7 +20738,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c34925c8-5f57-4b6c-9974-04e974b09b90")
-		(property "Reference" "P105"
+		(property "Reference" "P107"
 			(at 260.35 95.25 0)
 			(effects
 				(font
@@ -20904,7 +20904,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "P105")
+					(reference "P107")
 					(unit 1)
 				)
 			)
@@ -21140,7 +21140,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfe8cad5-184c-4ee7-80ad-cb20b29931c8")
-		(property "Reference" "J201"
+		(property "Reference" "J101"
 			(at 205.74 76.1999 90)
 			(effects
 				(font
@@ -21224,7 +21224,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "J201")
+					(reference "J101")
 					(unit 1)
 				)
 			)
@@ -21240,7 +21240,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3b6ffca-60ae-4018-bac4-5b72b33911e5")
-		(property "Reference" "#PWR0206"
+		(property "Reference" "#PWR0106"
 			(at 218.44 113.03 0)
 			(effects
 				(font
@@ -21290,7 +21290,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "#PWR0206")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -21306,7 +21306,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4979e20-59b0-4908-9941-bce3da8bf910")
-		(property "Reference" "D201"
+		(property "Reference" "D101"
 			(at 265.43 21.9074 90)
 			(effects
 				(font
@@ -21369,7 +21369,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "D201")
+					(reference "D101")
 					(unit 1)
 				)
 			)
@@ -21384,7 +21384,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ebeb22ae-3b51-4f0d-ab2c-6745293b1a2a")
-		(property "Reference" "R211"
+		(property "Reference" "R102"
 			(at 128.778 184.15 90)
 			(effects
 				(font
@@ -21436,7 +21436,7 @@
 		(instances
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "R211")
+					(reference "R102")
 					(unit 1)
 				)
 			)
