@@ -59411,7 +59411,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin input input_low
 				(at 21.59 27.94 180)
 				(length 7.62)
 				(name "~{RxCA}"
