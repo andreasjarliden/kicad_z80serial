@@ -14059,107 +14059,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:PWR_FLAG"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:VCC"
 			(power)
 			(pin_numbers
@@ -15873,16 +15772,40 @@
 		(uuid "ee531c2b-914e-47db-a272-02449cff8e67")
 	)
 	(no_connect
+		(at 187.96 139.7)
+		(uuid "06823c0c-6a8d-4bb8-8614-9ece6bec7c39")
+	)
+	(no_connect
 		(at 194.31 27.94)
 		(uuid "09983d23-9611-4413-8013-50470e780433")
+	)
+	(no_connect
+		(at 187.96 124.46)
+		(uuid "0f3a0360-0937-4645-b938-2376b83eff0a")
+	)
+	(no_connect
+		(at 187.96 119.38)
+		(uuid "176f6642-4768-43d2-a12a-9eb9efbe927a")
 	)
 	(no_connect
 		(at 255.27 101.6)
 		(uuid "185d2110-9d65-4458-a246-7398f2637f7b")
 	)
 	(no_connect
+		(at 262.89 87.63)
+		(uuid "1affd09f-13d0-4f96-86a3-2e34a091f751")
+	)
+	(no_connect
+		(at 187.96 121.92)
+		(uuid "216d07e8-c1e2-41b9-b083-d6ed346107fc")
+	)
+	(no_connect
 		(at 267.97 124.46)
 		(uuid "54cd070b-2f6e-4611-b444-7bd89c789002")
+	)
+	(no_connect
+		(at 187.96 116.84)
+		(uuid "5727b331-3df4-40e9-bf05-7f723cb280a1")
 	)
 	(no_connect
 		(at 267.97 129.54)
@@ -15915,6 +15838,10 @@
 	(no_connect
 		(at 255.27 106.68)
 		(uuid "8730f356-6320-474f-9d6a-5b420649c176")
+	)
+	(no_connect
+		(at 187.96 142.24)
+		(uuid "955a6e7b-887c-44d7-a87b-d74543ae0fb5")
 	)
 	(no_connect
 		(at 255.27 147.32)
@@ -15979,6 +15906,10 @@
 	(no_connect
 		(at 267.97 134.62)
 		(uuid "e21a4c68-7548-4d88-b78d-a91767bb39f6")
+	)
+	(no_connect
+		(at 187.96 137.16)
+		(uuid "ef4e4ee0-88ab-45dd-8555-a979c6f4e5d5")
 	)
 	(no_connect
 		(at 255.27 137.16)
@@ -17924,6 +17855,16 @@
 		)
 		(uuid "2b190d4c-e217-4cd6-a9cd-99fee858c7f7")
 	)
+	(label "~{TXLED}"
+		(at 194.31 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2b671041-2546-46cc-b457-4fbc33c41596")
+	)
 	(label "GND"
 		(at 63.5 172.72 180)
 		(effects
@@ -18174,16 +18115,6 @@
 		)
 		(uuid "7f293413-968a-4474-938b-f789977a904d")
 	)
-	(label "VCC"
-		(at 20.32 21.59 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "7f35484f-58ca-431c-acb9-6832e7d00e4d")
-	)
 	(label "GND"
 		(at 255.27 109.22 180)
 		(effects
@@ -18394,6 +18325,16 @@
 		)
 		(uuid "ac624b76-25cf-4296-91f8-7b4f92f75e71")
 	)
+	(label "~{TXLED}"
+		(at 187.96 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ac7cdfba-3fd5-4560-8097-b0dbcd233c74")
+	)
 	(label "IEO_SIO"
 		(at 68.58 163.83 180)
 		(effects
@@ -18453,16 +18394,6 @@
 			(justify left bottom)
 		)
 		(uuid "be174b2e-97eb-437c-b675-106c199a624e")
-	)
-	(label "GND"
-		(at 31.75 21.59 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "c438305d-36d0-4b44-a93b-32f799b037c5")
 	)
 	(label "IEI_SIO"
 		(at 68.58 161.29 180)
@@ -18544,6 +18475,16 @@
 		)
 		(uuid "d4caf15d-f9a2-47f9-b9f0-9090028f5361")
 	)
+	(label "~{RXLED}"
+		(at 212.09 160.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "da763ff2-3579-4efb-90be-b8eb605019d6")
+	)
 	(label "VCC"
 		(at 63.5 175.26 180)
 		(effects
@@ -18593,6 +18534,16 @@
 			(justify left bottom)
 		)
 		(uuid "e3fdd047-665a-49c1-9c15-410191787ade")
+	)
+	(label "~{RXLED}"
+		(at 187.96 134.62 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e415da87-2a4e-465b-9b96-38953b5c52b7")
 	)
 	(label "VCC"
 		(at 205.74 96.52 90)
@@ -21292,6 +21243,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 194.31 163.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c26c82e-5164-4456-b7af-d35677bc2e42")
+		(property "Reference" "D102"
+			(at 198.12 164.1474 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 198.12 166.6874 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+			(at 194.31 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 194.31 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 194.31 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "bea88826-8b05-47ec-8aa4-92dac0f77fe2")
+		)
+		(pin "1"
+			(uuid "b1da13c3-d448-46ec-81bf-b0571fddd9bc")
+		)
+		(instances
+			(project "z80serial"
+				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
+					(reference "D102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Interface_USB:FT232RL")
 		(at 208.28 124.46 0)
 		(mirror y)
@@ -21516,6 +21546,142 @@
 			(project ""
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
 					(reference "RN102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 194.31 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "48471fda-d8aa-440e-8910-a97be51466b5")
+		(property "Reference" "#PWR0110"
+			(at 194.31 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 194.31 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 194.31 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 194.31 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "296479b5-0406-448f-83b7-d284fd66a411")
+		)
+		(instances
+			(project ""
+				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 212.09 171.45 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "589dd260-b045-4c22-8e8d-77c874b80754")
+		(property "Reference" "R107"
+			(at 214.63 170.1799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "470"
+			(at 214.63 172.7199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 213.868 171.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 212.09 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 212.09 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "46af64a4-b837-4c13-a248-61cb4e7d0670")
+		)
+		(pin "1"
+			(uuid "f2ded099-3e6e-4089-bbc5-d26cc6904dbd")
+		)
+		(instances
+			(project "z80serial"
+				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -22308,6 +22474,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 212.09 163.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c32c0233-e818-4e0d-b714-1a4da515e6f9")
+		(property "Reference" "D103"
+			(at 215.9 164.1474 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 215.9 166.6874 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
+			(at 212.09 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 212.09 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 212.09 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 212.09 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5621616d-04be-4f0f-a120-7463a9e2b1cd")
+		)
+		(pin "1"
+			(uuid "2d7803d4-3b98-412f-ae60-347e1b2e0f3a")
+		)
+		(instances
+			(project "z80serial"
+				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
+					(reference "D103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_02x20_Odd_Even")
 		(at 260.35 121.92 0)
 		(unit 1)
@@ -22489,17 +22734,17 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 31.75 21.59 0)
+		(lib_id "power:GND")
+		(at 212.09 175.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c4eaf724-adac-4343-9950-5c90d0534651")
-		(property "Reference" "#FLG0102"
-			(at 31.75 19.685 0)
+		(uuid "cc922084-c475-41ba-8941-53b5ba80d122")
+		(property "Reference" "#PWR0111"
+			(at 212.09 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22507,8 +22752,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 31.75 16.51 0)
+		(property "Value" "GND"
+			(at 212.09 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22516,7 +22761,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 21.59 0)
+			(at 212.09 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22524,8 +22769,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 31.75 21.59 0)
+		(property "Datasheet" ""
+			(at 212.09 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22533,8 +22778,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 31.75 21.59 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 212.09 175.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22543,78 +22788,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "2f881e75-4760-472d-9b4f-f5aa48e0456d")
+			(uuid "3f10c226-e94c-4d9f-9bd8-3c83fbe57acd")
 		)
 		(instances
-			(project "z80"
+			(project "z80serial"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "#FLG0102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 20.32 21.59 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d6692e26-7ecf-454f-995b-58503530e868")
-		(property "Reference" "#FLG0101"
-			(at 20.32 19.685 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 20.32 16.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 20.32 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 20.32 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 20.32 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bb4f0b9e-abfa-4352-bd64-ed54baab59ab")
-		)
-		(instances
-			(project ""
-				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
-					(reference "#FLG0101")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -23015,6 +23194,76 @@
 			(project "z80"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
 					(reference "R102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 194.31 171.45 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec846a0f-5fdd-4f48-b7f2-bf4dbed1e76a")
+		(property "Reference" "R106"
+			(at 196.85 170.1799 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "470"
+			(at 196.85 172.7199 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 196.088 171.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 194.31 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "70ef50ad-56be-499f-b116-96f213a728d4")
+		)
+		(pin "1"
+			(uuid "6798b2d0-e916-40c7-84ee-d716a0ec5665")
+		)
+		(instances
+			(project "z80serial"
+				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
+					(reference "R106")
 					(unit 1)
 				)
 			)
