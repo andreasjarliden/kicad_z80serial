@@ -6416,6 +6416,169 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x03_Pin"
 			(pin_names
 				(offset 1.016)
@@ -15593,6 +15756,16 @@
 		)
 		(uuid "2d6ac640-e1ef-468d-90cd-0aaf76000c71")
 	)
+	(text "Optional Reset using DTR-signal"
+		(exclude_from_sim no)
+		(at 40.64 78.232 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "56f540fd-8e5e-401e-8ecb-873a10b7e7bd")
+	)
 	(text "To CZ/T0"
 		(exclude_from_sim no)
 		(at 170.434 160.528 0)
@@ -15802,10 +15975,6 @@
 	(no_connect
 		(at 267.97 124.46)
 		(uuid "54cd070b-2f6e-4611-b444-7bd89c789002")
-	)
-	(no_connect
-		(at 187.96 116.84)
-		(uuid "5727b331-3df4-40e9-bf05-7f723cb280a1")
 	)
 	(no_connect
 		(at 267.97 129.54)
@@ -17277,6 +17446,16 @@
 	)
 	(wire
 		(pts
+			(xy 46.99 90.17) (xy 40.64 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1b8b720-30bd-474d-ae2a-fec382ed3909")
+	)
+	(wire
+		(pts
 			(xy 138.43 45.72) (xy 166.37 45.72)
 		)
 		(stroke
@@ -17846,7 +18025,7 @@
 		(uuid "2aeb51b6-2275-41ad-8406-b53931c1e82e")
 	)
 	(label "IEI_CTC"
-		(at 31.75 73.66 0)
+		(at 31.75 33.02 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -17894,6 +18073,16 @@
 			(justify left bottom)
 		)
 		(uuid "2f65722b-c663-4b90-accb-70f881419ec9")
+	)
+	(label "~{DCDA}"
+		(at 187.96 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3200645c-4d9d-4631-a4a9-f21cdf248c7d")
 	)
 	(label "VCC"
 		(at 190.5 78.74 180)
@@ -18034,6 +18223,16 @@
 			(justify right bottom)
 		)
 		(uuid "692595bb-e755-4e76-b63c-b72e8df6bf7c")
+	)
+	(label "~{DCDA}"
+		(at 54.61 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6a54c825-721e-4c4d-bbba-a090811e8aac")
 	)
 	(label "ZC{slash}TO2"
 		(at 144.78 25.4 0)
@@ -18276,7 +18475,7 @@
 		(uuid "a60b5d29-88ed-425d-857e-b53c1fc63d69")
 	)
 	(label "VCC"
-		(at 31.75 76.2 0)
+		(at 31.75 35.56 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -18556,7 +18755,7 @@
 		(uuid "e7ec293f-ea80-4cb8-babb-2b686fadfb94")
 	)
 	(label "IEO_CTC"
-		(at 31.75 71.12 0)
+		(at 31.75 30.48 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -18645,6 +18844,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "~{RESET}"
+		(shape input)
+		(at 40.64 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0dce601e-7044-45e7-83be-a59008a58d17")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.3703 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -19921,7 +20142,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 26.67 73.66 0)
+		(at 26.67 33.02 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -19930,7 +20151,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-0000568fe22f")
 		(property "Reference" "P101"
-			(at 30.226 67.564 0)
+			(at 30.226 26.924 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19938,7 +20159,7 @@
 			)
 		)
 		(property "Value" "Interrupt Daisy Chain CTC"
-			(at 24.384 71.882 90)
+			(at 24.384 31.242 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19946,7 +20167,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 26.67 73.66 0)
+			(at 26.67 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19955,7 +20176,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 26.67 73.66 0)
+			(at 26.67 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19964,7 +20185,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 26.67 73.66 0)
+			(at 26.67 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21841,6 +22062,74 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 50.8 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "61f6444b-fa70-4c52-a9ee-ab5e90230c0f")
+		(property "Reference" "C1"
+			(at 50.8 82.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 50.8 85.09 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 54.61 89.2048 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 50.8 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f61b8a59-fc46-4044-9cf5-9924beaaa80a")
+		)
+		(pin "1"
+			(uuid "b3cdeb1c-a95c-498a-8f48-4e4e059777e2")
+		)
+		(instances
+			(project ""
+				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 237.49 110.49 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -23333,6 +23622,74 @@
 			(project "z80serial"
 				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
 					(reference "C104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 35.56 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f391aa5d-599f-42df-813a-4848c3610d48")
+		(property "Reference" "J1"
+			(at 36.195 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 36.195 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 35.56 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 35.56 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 35.56 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "48d1e59e-c064-4526-8e84-568b0710b068")
+		)
+		(pin "2"
+			(uuid "d7ff0d73-90a2-4e36-94e6-8297dae16c7d")
+		)
+		(instances
+			(project ""
+				(path "/e7eeb274-d662-49f9-a7ce-d4911c9f2b64"
+					(reference "J1")
 					(unit 1)
 				)
 			)
