@@ -20598,6 +20598,30 @@
 			)
 		)
 	)
+	(global_label "CLK"
+		(shape input)
+		(at 138.43 30.48 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.524 1.524)
+			)
+			(justify left)
+		)
+		(uuid "b6fff1e3-576c-47ea-972f-5dfa6b124f7c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.2934 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "~{CTC_CE}"
 		(shape input)
 		(at 68.58 53.34 180)
